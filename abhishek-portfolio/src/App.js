@@ -298,7 +298,7 @@ function Contact() {
           </motion.a>
         </div>
         <div style={{ display: 'flex', gap: '1.5rem', justifyContent: 'center' }}>
-          {[['LinkedIn', 'https://linkedin.com'], ['GitHub', 'https://github.com']].map(([l, h]) => (
+          {[['LinkedIn', 'https://www.linkedin.com/in/abhishek-pisal-a3037624b/'], ['GitHub', 'https://github.com/pisalabhishek']].map(([l, h]) => (
             <motion.a key={l} href={h} target="_blank" rel="noreferrer" whileHover={{ color: 'var(--accent)' }} style={{ fontFamily: 'var(--mono)', fontSize: '0.75rem', color: 'var(--text2)', textDecoration: 'none', letterSpacing: '0.1em', transition: 'color 0.2s' }} data-hover>
               {l} ↗
             </motion.a>
