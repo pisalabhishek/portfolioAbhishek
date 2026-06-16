@@ -120,7 +120,7 @@ function Hero() {
   const { scrollY } = useScroll();
   const y = useTransform(scrollY, [0, 500], [0, 120]);
   const op = useTransform(scrollY, [0, 300], [1, 0]);
-  const words = ['Machine Learning Engineer', 'NLP Enthusiast', 'GenAI Builder', 'Data Storyteller'];
+  const words = ['AIML Engineer'];
   const [idx, setIdx] = useState(0);
   useEffect(() => { const t = setInterval(() => setIdx(i => (i + 1) % words.length), 2500); return () => clearInterval(t); }, []);
   return (
@@ -292,9 +292,6 @@ function Contact() {
         <div style={{ display: 'flex', gap: '1rem', justifyContent: 'center', flexWrap: 'wrap', marginBottom: '2rem' }}>
           <motion.a href="mailto:pisalabhishek15@gmail.com" whileHover={{ scale: 1.04, background: 'var(--accent)', color: 'white' }} style={{ padding: '0.9rem 2rem', border: '1px solid var(--accent)', color: 'var(--accent)', fontFamily: 'var(--mono)', fontSize: '0.8rem', textDecoration: 'none', letterSpacing: '0.1em', transition: 'all 0.2s' }} data-hover>
             pisalabhishek15@gmail.com
-          </motion.a>
-          <motion.a href="tel:+918446036379" whileHover={{ scale: 1.04, background: 'rgba(255,255,255,0.05)' }} style={{ padding: '0.9rem 2rem', border: '1px solid rgba(255,255,255,0.1)', color: 'var(--text2)', fontFamily: 'var(--mono)', fontSize: '0.8rem', textDecoration: 'none', letterSpacing: '0.1em', transition: 'all 0.2s' }} data-hover>
-            +91 84460 36379
           </motion.a>
         </div>
         <div style={{ display: 'flex', gap: '1.5rem', justifyContent: 'center' }}>
