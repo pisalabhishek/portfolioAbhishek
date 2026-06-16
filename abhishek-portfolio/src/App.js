@@ -6,9 +6,9 @@ const NAV = ['About', 'Experience', 'Projects', 'Skills', 'Contact'];
 
 const EXPERIENCE = [
   {
-    role: 'Data Annotation Engineer',
+    role: 'AI Engineer',
     company: 'Qualitas Global',
-    period: 'Mar 2026 – Present',
+    period: 'April 2026 – Present',
     tag: 'Current',
     color: '#43e97b',
     points: [
@@ -21,7 +21,7 @@ const EXPERIENCE = [
   {
     role: 'AI/ML Intern',
     company: 'Puneri Pattern Pvt Ltd',
-    period: 'Oct 2025 – Feb 2026',
+    period: 'Oct 2025 – Mar 2026',
     tag: 'Completed',
     color: '#6c63ff',
     points: [
